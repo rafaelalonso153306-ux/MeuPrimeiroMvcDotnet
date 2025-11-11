@@ -1,0 +1,14 @@
+C:\Users\rafael.aschagas\Desktop\Backend\PilarEncapsulamento\bin\Debug\net9.0\PilarEncapsulamento.exe
+C:\Users\rafael.aschagas\Desktop\Backend\PilarEncapsulamento\bin\Debug\net9.0\PilarEncapsulamento.deps.json
+C:\Users\rafael.aschagas\Desktop\Backend\PilarEncapsulamento\bin\Debug\net9.0\PilarEncapsulamento.runtimeconfig.json
+C:\Users\rafael.aschagas\Desktop\Backend\PilarEncapsulamento\bin\Debug\net9.0\PilarEncapsulamento.dll
+C:\Users\rafael.aschagas\Desktop\Backend\PilarEncapsulamento\bin\Debug\net9.0\PilarEncapsulamento.pdb
+C:\Users\rafael.aschagas\Desktop\Backend\PilarEncapsulamento\obj\Debug\net9.0\PilarEncapsulamento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rafael.aschagas\Desktop\Backend\PilarEncapsulamento\obj\Debug\net9.0\PilarEncapsulamento.AssemblyInfoInputs.cache
+C:\Users\rafael.aschagas\Desktop\Backend\PilarEncapsulamento\obj\Debug\net9.0\PilarEncapsulamento.AssemblyInfo.cs
+C:\Users\rafael.aschagas\Desktop\Backend\PilarEncapsulamento\obj\Debug\net9.0\PilarEncapsulamento.csproj.CoreCompileInputs.cache
+C:\Users\rafael.aschagas\Desktop\Backend\PilarEncapsulamento\obj\Debug\net9.0\PilarEncapsulamento.dll
+C:\Users\rafael.aschagas\Desktop\Backend\PilarEncapsulamento\obj\Debug\net9.0\refint\PilarEncapsulamento.dll
+C:\Users\rafael.aschagas\Desktop\Backend\PilarEncapsulamento\obj\Debug\net9.0\PilarEncapsulamento.pdb
+C:\Users\rafael.aschagas\Desktop\Backend\PilarEncapsulamento\obj\Debug\net9.0\PilarEncapsulamento.genruntimeconfig.cache
+C:\Users\rafael.aschagas\Desktop\Backend\PilarEncapsulamento\obj\Debug\net9.0\ref\PilarEncapsulamento.dll

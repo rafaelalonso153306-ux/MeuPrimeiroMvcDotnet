@@ -1,0 +1,14 @@
+C:\Users\rafael.aschagas\Desktop\Backend\MeuPrimeiroProjeto\bin\Debug\net9.0\MeuPrimeiroProjeto.exe
+C:\Users\rafael.aschagas\Desktop\Backend\MeuPrimeiroProjeto\bin\Debug\net9.0\MeuPrimeiroProjeto.deps.json
+C:\Users\rafael.aschagas\Desktop\Backend\MeuPrimeiroProjeto\bin\Debug\net9.0\MeuPrimeiroProjeto.runtimeconfig.json
+C:\Users\rafael.aschagas\Desktop\Backend\MeuPrimeiroProjeto\bin\Debug\net9.0\MeuPrimeiroProjeto.dll
+C:\Users\rafael.aschagas\Desktop\Backend\MeuPrimeiroProjeto\bin\Debug\net9.0\MeuPrimeiroProjeto.pdb
+C:\Users\rafael.aschagas\Desktop\Backend\MeuPrimeiroProjeto\obj\Debug\net9.0\MeuPrimeiroProjeto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rafael.aschagas\Desktop\Backend\MeuPrimeiroProjeto\obj\Debug\net9.0\MeuPrimeiroProjeto.AssemblyInfoInputs.cache
+C:\Users\rafael.aschagas\Desktop\Backend\MeuPrimeiroProjeto\obj\Debug\net9.0\MeuPrimeiroProjeto.AssemblyInfo.cs
+C:\Users\rafael.aschagas\Desktop\Backend\MeuPrimeiroProjeto\obj\Debug\net9.0\MeuPrimeiroProjeto.csproj.CoreCompileInputs.cache
+C:\Users\rafael.aschagas\Desktop\Backend\MeuPrimeiroProjeto\obj\Debug\net9.0\MeuPrimeiroProjeto.dll
+C:\Users\rafael.aschagas\Desktop\Backend\MeuPrimeiroProjeto\obj\Debug\net9.0\refint\MeuPrimeiroProjeto.dll
+C:\Users\rafael.aschagas\Desktop\Backend\MeuPrimeiroProjeto\obj\Debug\net9.0\MeuPrimeiroProjeto.pdb
+C:\Users\rafael.aschagas\Desktop\Backend\MeuPrimeiroProjeto\obj\Debug\net9.0\MeuPrimeiroProjeto.genruntimeconfig.cache
+C:\Users\rafael.aschagas\Desktop\Backend\MeuPrimeiroProjeto\obj\Debug\net9.0\ref\MeuPrimeiroProjeto.dll

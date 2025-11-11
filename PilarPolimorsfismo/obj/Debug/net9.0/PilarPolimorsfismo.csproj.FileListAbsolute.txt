@@ -1,0 +1,4 @@
+C:\Users\rafael.aschagas\Desktop\Backend\PilarPolimorsfismo\obj\Debug\net9.0\PilarPolimorsfismo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rafael.aschagas\Desktop\Backend\PilarPolimorsfismo\obj\Debug\net9.0\PilarPolimorsfismo.AssemblyInfoInputs.cache
+C:\Users\rafael.aschagas\Desktop\Backend\PilarPolimorsfismo\obj\Debug\net9.0\PilarPolimorsfismo.AssemblyInfo.cs
+C:\Users\rafael.aschagas\Desktop\Backend\PilarPolimorsfismo\obj\Debug\net9.0\PilarPolimorsfismo.csproj.CoreCompileInputs.cache
