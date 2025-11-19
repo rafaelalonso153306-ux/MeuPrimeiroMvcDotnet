@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "vpKPIMZtrYEZw6zxwll9T0ylWGoKyyf0rubIyMtoNjQ=",
+  "Hash": "G0BXeDEg/jDy+02jvtWv/HxVtxfZ5f6jEbvdh13mC7o=",
   "Source": "MeuPrimeiroMvc",
   "BasePath": "_content/MeuPrimeiroMvc",
   "Mode": "Default",
@@ -1443,6 +1443,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\favicon.ico"
+    },
+    {
+      "Identity": "C:\\Users\\rafael.aschagas\\Desktop\\Backend\\MeuPrimeiroMvc\\wwwroot\\img\\equipe\\Image 5.png",
+      "SourceId": "MeuPrimeiroMvc",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\rafael.aschagas\\Desktop\\Backend\\MeuPrimeiroMvc\\wwwroot\\",
+      "BasePath": "_content/MeuPrimeiroMvc",
+      "RelativePath": "img/equipe/Image 5#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hp76alr2pk",
+      "Integrity": "hVogUmP/e3RKW0cW0Ksa/lxL02txhTU+PCeWHAA0iO4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\img\\equipe\\Image 5.png"
     },
     {
       "Identity": "C:\\Users\\rafael.aschagas\\Desktop\\Backend\\MeuPrimeiroMvc\\wwwroot\\js\\site.js",
@@ -3320,6 +3341,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-wfFuuYm+Lh6RbCeeiUqxw334b/hIOkp5j9eokGUM1Y0="
+        }
+      ]
+    },
+    {
+      "Route": "img/equipe/Image 5.hp76alr2pk.png",
+      "AssetFile": "C:\\Users\\rafael.aschagas\\Desktop\\Backend\\MeuPrimeiroMvc\\wwwroot\\img\\equipe\\Image 5.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1195808"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hVogUmP/e3RKW0cW0Ksa/lxL02txhTU+PCeWHAA0iO4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 01:12:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hp76alr2pk"
+        },
+        {
+          "Name": "label",
+          "Value": "img/equipe/Image 5.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hVogUmP/e3RKW0cW0Ksa/lxL02txhTU+PCeWHAA0iO4="
+        }
+      ]
+    },
+    {
+      "Route": "img/equipe/Image 5.png",
+      "AssetFile": "C:\\Users\\rafael.aschagas\\Desktop\\Backend\\MeuPrimeiroMvc\\wwwroot\\img\\equipe\\Image 5.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1195808"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hVogUmP/e3RKW0cW0Ksa/lxL02txhTU+PCeWHAA0iO4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 01:12:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hVogUmP/e3RKW0cW0Ksa/lxL02txhTU+PCeWHAA0iO4="
         }
       ]
     },

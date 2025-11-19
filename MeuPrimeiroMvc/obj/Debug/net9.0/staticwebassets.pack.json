@@ -13,6 +13,10 @@
       "PackagePath": "staticwebassets\\favicon.ico"
     },
     {
+      "Id": "C:\\Users\\rafael.aschagas\\Desktop\\Backend\\MeuPrimeiroMvc\\wwwroot\\img\\equipe\\Image 5.png",
+      "PackagePath": "staticwebassets\\img\\equipe\\Image 5.png"
+    },
+    {
       "Id": "C:\\Users\\rafael.aschagas\\Desktop\\Backend\\MeuPrimeiroMvc\\wwwroot\\js\\site.js",
       "PackagePath": "staticwebassets\\js\\site.js"
     },
